@@ -1,5 +1,17 @@
 Write your reflection here.
 
+This assignment helped me learn how to create maps and different aspects of map making in 
+python code. For example in charts.py we use folium to create the map as well as later add
+a marker. Folium.Marker allowed me to choose a location, choose an icon as well as icon color, 
+and add both a popup and tooltip to the marker, in which a popup is clicked on and a tooltip
+is hovered over. One thing I struggled with was creating the choropleth function. There were a 
+lot of arguments to fill in that I struggled to keep track of, therefore moving forward, I want 
+to keep adding choropleths to my maps to get more practice using them and their arguments as well as
+make sure I know what each argument is and what it does. The "where members live" map shows their 
+zip codes instead of where they shop, which could be inconsistent. The map does not tell us 
+about people who frequent the stores but don't live in the zip code, therefore leaving out
+other customers.
+
 See reflection.md for what makes a good reflection — be specific, use the
 terminology from this assignment (heatmap, violin plot, interactive chart, hover,
 Folium marker, popup, choropleth, GeoJSON, polygon, spatial join,
